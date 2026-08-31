@@ -10,7 +10,7 @@
 **Professor:** Marcelo Bezerra  
 **Grupo I:** Guilherme Machado Faria, Juan Carlos de Sousa Pereira, Victor Manuel Soares da Silva  
 **Data:** Maio de 2026 | **Versão:** 1.0  
-**Repositório:** [https://github.com/oshippai/requisitos-2026-gac-grupol](https://github.com/oshippai/requisitos-2026-gac-grupol)
+**Repositório:** [https://github.com/otijolo/requisitos-2026-gac-grupol](https://github.com/otijolo/requisitos-2026-gac-grupol)
 
 ---
 

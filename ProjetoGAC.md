@@ -121,7 +121,7 @@ As telas do sistema GAC foram desenhadas e desenvolvidas focando na usabilidade 
 ### 💻 Protótipo Interativo Unificado (Painel Administrativo e Atendente)
 O protótipo principal foi construído em código (React/Tailwind) e hospedado via GitHub Pages para facilitar o teste de usabilidade em tempo real. Ele simula tanto o login do Atendente (Retirada, Devolução e Consulta) quanto o login do Administrador (Gestão de Ativos e Equipe).
 
-> 🔗 **Acessar Protótipo Web:** [https://oshippai.github.io/requisitos-2026-gac-grupoI/](https://oshippai.github.io/requisitos-2026-gac-grupoI/)
+> 🔗 **Acessar Protótipo Web:** [https://otijolo.github.io/requisitos-2026-gac-grupoI/](https://otijolo.github.io/requisitos-2026-gac-grupoI/)
 
 ### 📧 Wireframe: Visão do Professor (Aceite de Termo por E-mail)
 Para simular a interface do usuário final, foi desenvolvido no Figma o fluxo que demonstra como o professor recebe a notificação institucional por e-mail e realiza a assinatura digital do Termo de Responsabilidade no próprio celular/computador.
